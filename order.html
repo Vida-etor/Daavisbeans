@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Online - Davi's Gob3</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span class="logo-text">DAVI'S GOB3</span>
+                </div>
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About Us</a>
+                    <a href="menu.html" class="nav-link">Menu</a>
+                    <a href="order.html" class="nav-link active">Order</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="tel:+233 24 101 8789" class="phone-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+233 24 101 8789</span>
+                    </a>
+                    <a href="contact.html" class="btn-request">Request a Call</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Order Hero Section -->
+    <section class="page-hero order-hero">
+        <div class="page-hero-overlay"></div>
+        <div class="container">
+            <h1 class="page-title">Order Online</h1>
+            <p class="page-subtitle">Delicious food delivered to your doorstep</p>
+        </div>
+    </section>
+
+    <!-- Order Content -->
+    <section class="order-content">
+        <div class="container">
+            <div class="order-layout">
+                <!-- Menu Selection -->
+                <div class="order-menu-section">
+                    <h2>Select Your Items</h2>
+                    <div class="order-categories">
+                        <button class="order-category-btn active" data-category="gob3">Gob3</button>
+                        <button class="order-category-btn" data-category="rice">Rice</button>
+                        <button class="order-category-btn" data-category="soups">Soups</button>
+                        <button class="order-category-btn" data-category="sides">Sides</button>
+                        <button class="order-category-btn" data-category="drinks">Drinks</button>
+                    </div>
+
+                    <!-- Gob3 Items -->
+                    <div class="order-items-section active" data-category="gob3">
+                        <div class="order-item-card" data-item="Classic Gob3" data-price="15.00">
+                            <div class="order-item-info">
+                                <h3>Classic Gob3</h3>
+                                <p>Traditional beans with fried plantain and gari</p>
+                                <span class="order-item-price">₵15.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                        <div class="order-item-card" data-item="Gob3 with Egg" data-price="18.00">
+                            <div class="order-item-info">
+                                <h3>Gob3 with Egg</h3>
+                                <p>Beans, plantain, gari with fried egg</p>
+                                <span class="order-item-price">₵18.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                        <div class="order-item-card" data-item="Gob3 with Fish" data-price="22.00">
+                            <div class="order-item-info">
+                                <h3>Gob3 with Fish</h3>
+                                <p>Beans, plantain, gari with fried fish</p>
+                                <span class="order-item-price">₵22.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                        <div class="order-item-card" data-item="Gob3 Special" data-price="28.00">
+                            <div class="order-item-info">
+                                <h3>Gob3 Special</h3>
+                                <p>Beans, plantain, gari, egg, and fish</p>
+                                <span class="order-item-price">₵28.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                        <div class="order-item-card" data-item="Gob3 with Chicken" data-price="25.00">
+                            <div class="order-item-info">
+                                <h3>Gob3 with Chicken</h3>
+                                <p>Classic Gob3 with tender, spiced chicken</p>
+                                <span class="order-item-price">₵25.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                        <div class="order-item-card" data-item="Gob3 with Meat" data-price="24.00">
+                            <div class="order-item-info">
+                                <h3>Gob3 with Meat</h3>
+                                <p>Traditional Gob3 with beef or goat meat</p>
+                                <span class="order-item-price">₵24.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Rice Items -->
+                    <div class="order-items-section" data-category="rice">
+                        <div class="order-item-card" data-item="Jollof Rice" data-price="20.00">
+                            <div class="order-item-info">
+                                <h3>Jollof Rice</h3>
+                                <p>Spicy tomato rice with chicken or fish</p>
+                                <span class="order-item-price">₵20.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                        <div class="order-item-card" data-item="Fried Rice" data-price="18.00">
+                            <div class="order-item-info">
+                                <h3>Fried Rice</h3>
+                                <p>Colorful fried rice with vegetables</p>
+                                <span class="order-item-price">₵18.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                        <div class="order-item-card" data-item="Waakye" data-price="22.00">
+                            <div class="order-item-info">
+                                <h3>Waakye</h3>
+                                <p>Rice and beans with gari and spaghetti</p>
+                                <span class="order-item-price">₵22.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Soups Items -->
+                    <div class="order-items-section" data-category="soups">
+                        <div class="order-item-card" data-item="Groundnut Soup" data-price="25.00">
+                            <div class="order-item-info">
+                                <h3>Groundnut Soup</h3>
+                                <p>Rich peanut soup with meat</p>
+                                <span class="order-item-price">₵25.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                        <div class="order-item-card" data-item="Palm Nut Soup" data-price="26.00">
+                            <div class="order-item-info">
+                                <h3>Palm Nut Soup</h3>
+                                <p>Traditional palm nut soup with fish or meat</p>
+                                <span class="order-item-price">₵26.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                        <div class="order-item-card" data-item="Light Soup" data-price="23.00">
+                            <div class="order-item-info">
+                                <h3>Light Soup</h3>
+                                <p>Light, flavorful soup with fish or meat</p>
+                                <span class="order-item-price">₵23.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Sides Items -->
+                    <div class="order-items-section" data-category="sides">
+                        <div class="order-item-card" data-item="Fried Plantain" data-price="8.00">
+                            <div class="order-item-info">
+                                <h3>Fried Plantain</h3>
+                                <p>Crispy, golden ripe plantain slices</p>
+                                <span class="order-item-price">₵8.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                        <div class="order-item-card" data-item="Gari" data-price="5.00">
+                            <div class="order-item-info">
+                                <h3>Gari</h3>
+                                <p>Roasted cassava granules</p>
+                                <span class="order-item-price">₵5.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Drinks Items -->
+                    <div class="order-items-section" data-category="drinks">
+                        <div class="order-item-card" data-item="Fresh Palm Wine" data-price="10.00">
+                            <div class="order-item-info">
+                                <h3>Fresh Palm Wine</h3>
+                                <p>Traditional palm wine, fresh and naturally sweet</p>
+                                <span class="order-item-price">₵10.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                        <div class="order-item-card" data-item="Fresh Coconut Water" data-price="8.00">
+                            <div class="order-item-info">
+                                <h3>Fresh Coconut Water</h3>
+                                <p>Refreshing natural coconut water</p>
+                                <span class="order-item-price">₵8.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                        <div class="order-item-card" data-item="Fresh Fruit Juice" data-price="7.00">
+                            <div class="order-item-info">
+                                <h3>Fresh Fruit Juice</h3>
+                                <p>Freshly squeezed juice - mango, pineapple, orange</p>
+                                <span class="order-item-price">₵7.00</span>
+                            </div>
+                            <button class="btn-add-to-cart">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cart and Checkout -->
+                <div class="order-cart-section">
+                    <div class="cart-container">
+                        <h2><i class="fas fa-shopping-cart"></i> Your Order</h2>
+                        <div id="cart-items" class="cart-items">
+                            <p class="cart-empty">Your cart is empty. Add items to get started!</p>
+                        </div>
+                        <div class="cart-summary">
+                            <div class="cart-totals">
+                                <div class="cart-row">
+                                    <span>Subtotal:</span>
+                                    <span id="cart-subtotal">₵0.00</span>
+                                </div>
+                                <div class="cart-row">
+                                    <span>Delivery Fee:</span>
+                                    <span id="delivery-fee">₵5.00</span>
+                                </div>
+                                <div class="cart-row cart-total">
+                                    <span>Total:</span>
+                                    <span id="cart-total">₵5.00</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Delivery Information -->
+                        <div class="delivery-form">
+                            <h3><i class="fas fa-map-marker-alt"></i> Delivery Information</h3>
+                            <form id="deliveryForm">
+                                <div class="form-group">
+                                    <label for="customer-name">Full Name *</label>
+                                    <input type="text" id="customer-name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="customer-phone">Phone Number *</label>
+                                    <input type="tel" id="customer-phone" name="phone" placeholder="+233 XX XXX XXXX" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="delivery-address">Delivery Address *</label>
+                                    <textarea id="delivery-address" name="address" rows="3" placeholder="Street address, area, landmark..." required></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="delivery-notes">Delivery Notes (Optional)</label>
+                                    <textarea id="delivery-notes" name="notes" rows="2" placeholder="Any special instructions..."></textarea>
+                                </div>
+                            </form>
+                        </div>
+
+                        <!-- Payment Section -->
+                        <div class="payment-section">
+                            <h3><i class="fas fa-credit-card"></i> Payment Method</h3>
+                            <div class="payment-methods">
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="mobile-money" checked>
+                                    <span><i class="fas fa-mobile-alt"></i> Mobile Money (MTN/Vodafone)</span>
+                                </label>
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="cash">
+                                    <span><i class="fas fa-money-bill"></i> Cash on Delivery</span>
+                                </label>
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="card">
+                                    <span><i class="fas fa-credit-card"></i> Card Payment</span>
+                                </label>
+                            </div>
+                            <div id="mobile-money-details" class="payment-details">
+                                <div class="form-group">
+                                    <label for="mobile-number">Mobile Money Number *</label>
+                                    <input type="tel" id="mobile-number" name="mobile-number" placeholder="024 XXX XXXX">
+                                </div>
+                                <div class="form-group">
+                                    <label for="network">Network *</label>
+                                    <select id="network" name="network">
+                                        <option value="">Select Network</option>
+                                        <option value="mtn">MTN</option>
+                                        <option value="vodafone">Vodafone</option>
+                                        <option value="airteltigo">AirtelTigo</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Place Order Button -->
+                        <button id="place-order-btn" class="btn-place-order" disabled>
+                            <i class="fas fa-check"></i> Place Order
+                        </button>
+                        <p class="order-note">* Minimum order: ₵20.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Success Modal -->
+    <div id="order-success-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <i class="fas fa-check-circle success-icon"></i>
+                <h2>Order Placed Successfully!</h2>
+                <p>Your order has been received and is being prepared.</p>
+                <p><strong>Order ID:</strong> <span id="order-id"></span></p>
+                <p>We'll contact you shortly to confirm your order.</p>
+                <p>Estimated delivery time: <strong>30-45 minutes</strong></p>
+                <button class="btn-primary" onclick="closeOrderModal()">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>DAVI'S GOB3</span>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>About Us</h4>
+                        <a href="about.html">Our Story</a>
+                        <a href="menu.html">Menu</a>
+                        <a href="index.html">Home</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <a href="order.html">Order Online</a>
+                        <a href="#">Take Away</a>
+                        <a href="#">Catering</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact</h4>
+                        <p>Mon - Sat: 6:00 AM - 10:00 PM</p>
+                        <p>48 Engineer Regiment, Teshie</p>
+                        <p>info@davisgob3.com</p>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Davi's Gob3. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="order.js"></script>
+</body>
+</html>

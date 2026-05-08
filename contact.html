@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Davi's Gob3</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span class="logo-text">DAVI'S GOB3</span>
+                </div>
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About Us</a>
+                    <a href="menu.html" class="nav-link">Menu</a>
+                    <a href="order.html" class="nav-link">Order</a>
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="tel:+233XXXXXXXXX" class="phone-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+233 24 101 8789</span>
+                    </a>
+                    <a href="contact.html" class="btn-request">Request a Call</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Hero Section -->
+    <!-- To change the hero image, either:
+         1. Replace 'contact-hero.jpg' in styles.css with your image filename
+         2. Or add inline style: style="background-image: url('your-image.jpg')" -->
+    <section class="page-hero contact-hero">
+        <div class="page-hero-overlay"></div>
+        <div class="container">
+            <h1 class="page-title">Contact Us</h1>
+            <p class="page-subtitle">We'd love to hear from you</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-content">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <h2>Send us a message</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Enter your name:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Your phone number:</label>
+                            <div class="phone-input-group">
+                                <span class="phone-prefix">+233</span>
+                                <input type="tel" id="phone" name="phone" placeholder="XX XXX XXXX" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Enter message:</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            <label for="consent">I consent to the processing of my personal data according to the rules.</label>
+                        </div>
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-section">
+                    <h2>Contact us in a convenient way:</h2>
+                    <div class="contact-info-card">
+                        <div class="info-item-large">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Location</h3>
+                                <p>48 Engineer Regiment, Teshie</p>
+                                <p>Greater Accra, Ghana</p>
+                            </div>
+                        </div>
+                        <div class="info-item-large">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Phone</h3>
+                                <p>+(233) 24 101 8789
+                                </p>
+                                
+                            </div>
+                        </div>
+                        
+                        <div class="info-item-large">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h3>Opening Hours</h3>
+                                <p>Monday - Saturday: 6:00 AM - 4:00 PM</p>
+                                <p>Sunday: We don't open</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="tel:+233241018789" class="btn-request-call">
+                        <i class="fas fa-phone"></i>
+                        Request a Call
+                    </a>
+                </div>
+            </div>
+
+            <!-- Map Section -->
+            <div class="map-section">
+                <h2>Find Us</h2>
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <p>48 Engineer Regiment, Teshie</p>
+                    <p>Greater Accra, Ghana</p>
+                    <small>Map integration can be added here</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>DAVI'S GOB3</span>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>About Us</h4>
+                        <a href="about.html">Our Story</a>
+                        <a href="menu.html">Menu</a>
+                        <a href="index.html">Home</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <a href="#">Dine In</a>
+                        <a href="#">Take Away</a>
+                        <a href="#">Catering</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact</h4>
+                        <p>Mon - Sat: 6:00 AM - 10:00 PM</p>
+                        <p>48 Engineer Regiment, Teshie</p>
+                        <p>info@davisgob3.com</p>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Davi's Gob3. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

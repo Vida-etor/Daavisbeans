@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Davi's Gob3 - Authentic Ghanaian Beans Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span class="logo-text">DAVI'S GOB3</span>
+                </div>
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="about.html" class="nav-link">About Us</a>
+                    <a href="menu.html" class="nav-link">Menu</a>
+                    <a href="order.html" class="nav-link">Order</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="tel:+233 24 101 8789" class="phone-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+233 24 101 8789</span>
+                    </a>
+                    <a href="contact.html" class="btn-request">Request a Call</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <!-- To change the hero image, either:
+         1. Replace 'hero-image.jpg' in styles.css with your image filename
+         2. Or add inline style: style="background-image: url('your-image.jpg')" -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Check out our <span class="highlight">authentic</span> Menu:
+                </h1>
+                <div class="hero-info">
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <span>6:00 AM - 4:00 PM</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>48 Engineer Regiment Market, Teshie</span>
+                    </div>
+                </div>
+                <a href="menu.html" class="btn-primary">View Menu</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- Featured Dishes Section -->
+    <section class="featured-dishes">
+        <div class="container">
+            <h2 class="section-title">You may like one of our dishes:</h2>
+            <div class="dish-categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="gob3">Gob3</button>
+                <button class="category-btn" data-category="rice">Rice Dishes</button>
+                <button class="category-btn" data-category="soups">Soups</button>
+                <button class="category-btn" data-category="sides">Sides</button>
+                <button class="category-btn" data-category="drinks">Drinks</button>
+            </div>
+            <div class="dishes-grid">
+                <div class="dish-card" data-category="gob3">
+                    <div class="dish-image">
+                        <!-- Replace 'images/classic-gob3.jpg' with your own image file -->
+                        <img src="images/download.jpg" alt="Classic Gob3" class="dish-img">
+                    </div>
+                    <div class="dish-info">
+                        <h3>Classic Gob3</h3>
+                        <p>Traditional beans with fried plantain and gari</p>
+                        <div class="dish-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="dish-price">₵15.00</div>
+                    </div>
+                </div>
+                <div class="dish-card" data-category="gob3">
+                    <div class="dish-image">
+                        <!-- Replace 'images/gob3-egg.jpg' with your own image file -->
+                        <img src="images/download (12).jpg" alt="Gob3 with Egg" class="dish-img">
+                    </div>
+                    <div class="dish-info">
+                        <h3>Gob3 with Egg</h3>
+                        <p>Beans, plantain, gari with fried egg</p>
+                        <div class="dish-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="dish-price">₵18.00</div>
+                    </div>
+                </div>
+                <div class="dish-card" data-category="gob3">
+                    <div class="dish-image">
+                        <!-- Replace 'images/gob3-fish.jpg' with your own image file -->
+                        <img src="images/download (11).jpg" alt="Gob3 with Fish" class="dish-img">
+                    </div>
+                    <div class="dish-info">
+                        <h3>Gob3 with Fish</h3>
+                        <p>Beans, plantain, gari with fried fish</p>
+                        <div class="dish-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="dish-price">₵22.00</div>
+                    </div>
+                </div>
+                <div class="dish-card" data-category="rice">
+                    <div class="dish-image">
+                        <!-- Replace 'images/jollof-rice.jpg' with your own image file -->
+                        <img src="images/Jollof Rice🇳🇬.jpg" alt="Jollof Rice" class="dish-img">
+                    </div>
+                    <div class="dish-info">
+                        <h3>Jollof Rice</h3>
+                        <p>Spicy tomato rice with chicken</p>
+                        <div class="dish-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="dish-price">₵20.00</div>
+                    </div>
+                </div>
+                <div class="dish-card" data-category="soups">
+                    <div class="dish-image">
+                        <!-- Replace 'images/groundnut-soup.jpg' with your own image file -->
+                        <img src="images/Groundnut Soup Recipe - Immaculate Bites.jpg" alt="Groundnut Soup" class="dish-img">
+                    </div>
+                    <div class="dish-info">
+                        <h3>Groundnut Soup</h3>
+                        <p>Rich peanut soup with meat</p>
+                        <div class="dish-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="dish-price">₵25.00</div>
+                    </div>
+                </div>
+                <div class="dish-card" data-category="sides">
+                    <div class="dish-image">
+                        <!-- Replace 'images/fried-plantain.jpg' with your own image file -->
+                        <img src="images/download (3).jpg" alt="Fried Plantain" class="dish-img">
+                    </div>
+                    <div class="dish-info">
+                        <h3>Fried Plantain</h3>
+                        <p>Crispy ripe plantain slices</p>
+                        <div class="dish-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="dish-price">₵8.00</div>
+                    </div>
+                </div>
+                <div class="dish-card" data-category="drinks">
+                    <div class="dish-image">
+                        <!-- Replace 'images/palm-wine.jpg' with your own image file -->
+                        <img src="images/download (10).jpg" alt="Juice and Drinks" class="dish-img">
+                    </div>
+                    <div class="dish-info">
+                        <h3>Fresh Fruit Juice and Drinks</h3>
+                        <p>Fresh fruit juice and drinks</p>
+                        <div class="dish-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="dish-price">₵10.00</div>
+                    </div>
+                </div>
+                <div class="dish-card" data-category="gob3">
+                    <div class="dish-image">
+                        <!-- Replace 'images/gob3-special.jpg' with your own image file -->
+                        <img src="images/download (8).jpg" alt="Gob3 Special" class="dish-img">
+                    </div>
+                    <div class="dish-info">
+                        <h3>Gob3 Special</h3>
+                        <p>Beans, plantain, gari, egg, and fish</p>
+                        <div class="dish-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="dish-price">₵28.00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What people say about us</h2>
+            <p class="section-subtitle">Come and join us as we serve authentic Ghanaian flavors that bring the community together!</p>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <h3>Kwame Mensah</h3>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"The best Gob3 in Teshie! Authentic taste and generous portions. I come here every week with my family. Highly recommend!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <h3>Ama Asante</h3>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Davi's Gob3 reminds me of home. The beans are perfectly cooked and the plantain is always fresh. Great service too!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <h3>Kofi Adjei</h3>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Affordable prices, delicious food, and friendly staff. This is my go-to spot for authentic Ghanaian meals. Keep it up!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>DAVI'S GOB3</span>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>About Us</h4>
+                        <a href="about.html">Our Story</a>
+                        <a href="menu.html">Menu</a>
+                        <a href="index.html">Home</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <a href="#">Dine In</a>
+                        <a href="#">Take Away</a>
+                        <a href="#">Catering</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact</h4>
+                        <p>Mon - Sat: 6:00 AM - 10:00 PM</p>
+                        <p>48 Engineer Regiment, Teshie</p>
+                        <p>info@davisgob3.com</p>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Davi's Gob3. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

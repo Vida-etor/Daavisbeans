@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Davi's Gob3</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span class="logo-text">DAVI'S GOB3</span>
+                </div>
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About Us</a>
+                    <a href="menu.html" class="nav-link active">Menu</a>
+                    <a href="order.html" class="nav-link">Order</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="tel:+233XXXXXXXXX" class="phone-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+233 241018789</span>
+                    </a>
+                    <a href="contact.html" class="btn-request">Request a Call</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menu Hero Section -->
+    <!-- To change the hero image, either:
+         1. Replace 'menu-hero.jpg' in styles.css with your image filename
+         2. Or add inline style: style="background-image: url('your-image.jpg')" -->
+    <section class="page-hero menu-hero">
+        <div class="page-hero-overlay"></div>
+        <div class="container">
+            <h1 class="page-title">Our Menu</h1>
+            <p class="page-subtitle">Authentic Ghanaian Flavors</p>
+        </div>
+    </section>
+
+    <!-- Menu Content -->
+    <section class="menu-content">
+        <div class="container">
+            <div class="menu-categories">
+                <button class="menu-category-btn active" data-category="gob3">Gob3 Dishes</button>
+                <button class="menu-category-btn" data-category="rice">Rice Dishes</button>
+                <button class="menu-category-btn" data-category="soups">Soups & Stews</button>
+                <button class="menu-category-btn" data-category="sides">Sides</button>
+                <button class="menu-category-btn" data-category="drinks">Drinks</button>
+            </div>
+
+            <!-- Gob3 Section -->
+            <div class="menu-section active" id="gob3">
+                <h2 class="menu-section-title">Gob3 Dishes</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Classic Gob3</h3>
+                            <p>Traditional beans cooked to perfection, served with fried plantain and gari. A timeless favorite!</p>
+                        </div>
+                        <div class="menu-item-price">₵15.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Gob3 with Egg</h3>
+                            <p>Our classic Gob3 topped with a perfectly fried egg. Rich, satisfying, and delicious.</p>
+                        </div>
+                        <div class="menu-item-price">₵18.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Gob3 with Fish</h3>
+                            <p>Beans, plantain, and gari served with crispy fried fish. A complete and hearty meal.</p>
+                        </div>
+                        <div class="menu-item-price">₵22.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Gob3 Special</h3>
+                            <p>The ultimate Gob3 experience! Beans, plantain, gari, fried egg, and fish all in one plate.</p>
+                        </div>
+                        <div class="menu-item-price">₵28.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Gob3 with Chicken</h3>
+                            <p>Classic Gob3 served with tender, spiced chicken. A protein-packed favorite.</p>
+                        </div>
+                        <div class="menu-item-price">₵25.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Gob3 with Meat</h3>
+                            <p>Traditional Gob3 with your choice of beef or goat meat, slow-cooked to perfection.</p>
+                        </div>
+                        <div class="menu-item-price">₵24.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rice Section -->
+            <div class="menu-section" id="rice">
+                <h2 class="menu-section-title">Rice Dishes</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Jollof Rice</h3>
+                            <p>Spicy, flavorful tomato rice cooked with aromatic spices. Served with chicken or fish.</p>
+                        </div>
+                        <div class="menu-item-price">₵20.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Fried Rice</h3>
+                            <p>Colorful fried rice with vegetables, served with your choice of protein.</p>
+                        </div>
+                        <div class="menu-item-price">₵18.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Waakye</h3>
+                            <p>Traditional rice and beans cooked together, served with gari, spaghetti, and your choice of protein.</p>
+                        </div>
+                        <div class="menu-item-price">₵22.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Plain Rice with Stew</h3>
+                            <p>Steamed rice served with rich, flavorful tomato stew and your choice of meat or fish.</p>
+                        </div>
+                        <div class="menu-item-price">₵19.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soups Section -->
+            <div class="menu-section" id="soups">
+                <h2 class="menu-section-title">Soups & Stews</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Groundnut Soup</h3>
+                            <p>Rich and creamy peanut soup with meat, served with fufu or rice balls.</p>
+                        </div>
+                        <div class="menu-item-price">₵25.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Palm Nut Soup</h3>
+                            <p>Traditional palm nut soup with fish or meat, served with fufu.</p>
+                        </div>
+                        <div class="menu-item-price">₵26.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Light Soup</h3>
+                            <p>Light, flavorful soup with fish or meat, perfect with fufu or rice balls.</p>
+                        </div>
+                        <div class="menu-item-price">₵23.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Pepper Soup</h3>
+                            <p>Spicy, aromatic pepper soup with fish or meat. A warming favorite.</p>
+                        </div>
+                        <div class="menu-item-price">₵24.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sides Section -->
+            <div class="menu-section" id="sides">
+                <h2 class="menu-section-title">Sides</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Fried Plantain</h3>
+                            <p>Crispy, golden ripe plantain slices. Perfect as a side or snack.</p>
+                        </div>
+                        <div class="menu-item-price">₵8.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Gari</h3>
+                            <p>Roasted cassava granules. A staple side dish.</p>
+                        </div>
+                        <div class="menu-item-price">₵5.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Fried Egg</h3>
+                            <p>Perfectly fried egg, sunny side up or over easy.</p>
+                        </div>
+                        <div class="menu-item-price">₵3.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Shito (Pepper Sauce)</h3>
+                            <p>Spicy black pepper sauce. Add some heat to your meal!</p>
+                        </div>
+                        <div class="menu-item-price">₵2.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks Section -->
+            <div class="menu-section" id="drinks">
+                <h2 class="menu-section-title">Drinks</h2>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Fresh Palm Wine</h3>
+                            <p>Traditional palm wine, fresh and naturally sweet.</p>
+                        </div>
+                        <div class="menu-item-price">₵10.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Fresh Coconut Water</h3>
+                            <p>Refreshing natural coconut water, straight from the coconut.</p>
+                        </div>
+                        <div class="menu-item-price">₵8.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Fresh Fruit Juice</h3>
+                            <p>Freshly squeezed juice - mango, pineapple, orange, or mixed.</p>
+                        </div>
+                        <div class="menu-item-price">₵7.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Soft Drinks</h3>
+                            <p>Coca-Cola, Fanta, Sprite, and other soft drinks.</p>
+                        </div>
+                        <div class="menu-item-price">₵5.00</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <h3>Bottled Water</h3>
+                            <p>Purified bottled water.</p>
+                        </div>
+                        <div class="menu-item-price">₵3.00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>DAVI'S GOB3</span>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>About Us</h4>
+                        <a href="about.html">Our Story</a>
+                        <a href="menu.html">Menu</a>
+                        <a href="index.html">Home</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <a href="#">Dine In</a>
+                        <a href="#">Take Away</a>
+                        <a href="#">Catering</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact</h4>
+                        <p>Mon - Sat: 6:00 AM - 10:00 PM</p>
+                        <p>48 Engineer Regiment, Teshie</p>
+                        <p>info@davisgob3.com</p>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Davi's Gob3. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
